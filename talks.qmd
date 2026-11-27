@@ -6,9 +6,6 @@ title: "Talks"
 - **Identificando o potencial de conservação de áreas úmidas usando ferramentas da teoria de redes complexas**  
   *Webinário Ecologia e Conservação de Ecossistemas Aquáticos do Sul do Brasil*, Pelotas, Brazil **Jan 2027**.
   
-- **The Architecture of Collapse: Linking Biodiversity Extinction Risk and Interaction Network Topology to Assess Ecological Fragility**  
-  *Rheinische Friedrich-Wilhelms-Universität Bonn & Leibniz Institute for the analysis of Biodiversity Change Biological Colloquium*, Bonn, Germany **Nov 2026**.
-  
 - **The Architecture of Collapse: Linking Species Extinction Risk to Network Fragility**  
   *British Ecological Society Annual Meeting*, Birmingham, England **Dec 2026**.
 
@@ -16,6 +13,9 @@ title: "Talks"
 
 ### 🇬🇧
   
+- **The Architecture of Collapse: Linking Biodiversity Extinction Risk and Interaction Network Topology to Assess Ecological Fragility**  
+  *Rheinische Friedrich-Wilhelms-Universität Bonn & Leibniz Institute for the analysis of Biodiversity Change Biological Colloquium*, Bonn, Germany **2026**.
+
 - **Functional robustness of reef fish networks to simulated coral extinction: A novel analytical approach**
   *British Ecological Society Annual Meeting*, Liverpool, England **2024**.
   
